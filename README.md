@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,35:3B82F6,70:8B5CF6,100:EC4899&height=260&section=header&text=Harsh%20Mani%20Singh&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=React.js%20Developer%20%E2%9A%A1%20Full-Stack%20Software%20Engineer&descSize=18&descColor=FFFFFF&descAlignY=60&animation=twinkling" alt="Header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,35:3B82F6,70:8B5CF6,100:EC4899&height=260&section=header&text=Harsh%20Mani%20Singh&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=React.js%20Developer%20%E2%9A%A1%20Full-Stack%20Software%20Engineer&descSize=18&descColor=E8E8FF&descAlignY=60&animation=twinkling" alt="Header" width="100%"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=780&height=50&lines=%3E+Hello+World%2C+I'm+Harsh+%F0%9F%91%8B;%3E+Full-Stack+Software+Engineer;%3E+React.js+%7C+Node.js+%7C+ASP.NET;%3E+Building+apps+used+by+500%2B+employees;%3E+Open+to+work.+Let's+build+something+great+%E2%9A%A1" alt="Typing SVG" /></a>
 
@@ -15,7 +15,7 @@
 ![Modules](https://img.shields.io/badge/ERP_%26_HRMS_MODULES-10%2B-EC4899?style=for-the-badge&labelColor=0D1117)
 ![Location](https://img.shields.io/badge/BASED_IN-NOIDA%2C_INDIA-3B82F6?style=for-the-badge&labelColor=0D1117)
 
-<img src="https://img.shields.io/badge/%E2%9A%A1_OPEN_TO_WORK-REACT_%7C_FULL--STACK_ROLES-FFFFFF?style=for-the-badge&labelColor=8B5CF6&color=0D1117" alt="Open to work"/>
+<img src="https://img.shields.io/badge/%E2%9A%A1_OPEN_TO_WORK-REACT_%7C_FULL--STACK_ROLES-FFFFFF?style=for-the-badge&labelColor=EC4899&color=FFFFFF" alt="Open to work"/>
 
 <br/>
 
@@ -181,7 +181,7 @@ I build **scalable web applications, enterprise solutions and real-time platform
 - Concurrent multi-camera RTSP feeds
 - Adaptive bitrate streaming
 - Automatic stream recovery
-- 🔵 **~35% lower latency**
+- 💜 **~35% lower latency**
 
 </td>
 <td width="50%" valign="top">
@@ -193,7 +193,7 @@ I build **scalable web applications, enterprise solutions and real-time platform
 - Automated payslip generation
 - Employee self-service portal
 - Supports **500+ employees**
-- 🟣 **~40% less HR processing time**
+- 💜 **~40% less HR processing time**
 
 </td>
 </tr>
@@ -219,7 +219,7 @@ Cross-platform database synchronization that keeps ERP and HRMS data consistent 
 
 | 📷 RTSP Cameras | ➜ | 🎞️ FFmpeg Pipeline | ➜ | ⚙️ Node.js Service | ➜ | 🖥️ React Monitoring UI |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| concurrent feeds | | adaptive bitrate | | auto stream recovery | | multi-camera grid |
+| concurrent feeds | ➜ | adaptive bitrate | ➜ | auto stream recovery | ➜ | multi-camera grid |
 
 </div>
 
@@ -229,7 +229,7 @@ Cross-platform database synchronization that keeps ERP and HRMS data consistent 
 
 | 🗄️ ERP Database | ⇄ | 🔁 UpdateDB Sync Module | ⇄ | 🗄️ HRMS Database |
 |:---:|:---:|:---:|:---:|:---:|
-| source of truth | | ASP.NET C# + REST APIs | | kept consistent |
+| source of truth | ⇄ | ASP.NET C# + REST APIs | ⇄ | kept consistent |
 
 </div>
 
@@ -248,17 +248,17 @@ Cross-platform database synchronization that keeps ERP and HRMS data consistent 
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=harshmani&background=0D1117&border=8B5CF6&stroke=3B82F6&ring=EC4899&fire=EC4899&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=EC4899&sideLabels=FFFFFF&dates=9E9E9E" alt="Streak" width="90%"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=harshmani&background=0D1117&border=8B5CF6&stroke=3B82F6&ring=EC4899&fire=8B5CF6&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=EC4899&sideLabels=A78BFA&dates=9CA3AF" alt="Streak" width="90%"/>
 
-<br/><br/>
+<br/>
 
 <img src="https://ghchart.rshah.org/8B5CF6/harshmani" alt="Contribution heatmap" width="100%"/>
 
 <br/><br/>
 
 <a href="https://github.com/harshmani?tab=followers"><img src="https://img.shields.io/github/followers/harshmani?style=for-the-badge&logo=github&logoColor=white&labelColor=3B82F6&color=0D1117" alt="Followers"/></a>
-<a href="https://github.com/harshmani?tab=repositories"><img src="https://img.shields.io/badge/Repositories-View_All-0D1117?style=for-the-badge&logo=github&logoColor=white&labelColor=8B5CF6" alt="Repositories"/></a>
-<a href="https://github.com/harshmani?tab=stars"><img src="https://img.shields.io/badge/Starred-View_All-0D1117?style=for-the-badge&logo=github&logoColor=white&labelColor=EC4899" alt="Stars"/></a>
+<a href="https://github.com/harshmani?tab=repositories"><img src="https://img.shields.io/badge/Public_Repos-View-0D1117?style=for-the-badge&logo=github&logoColor=white&labelColor=8B5CF6" alt="Repositories"/></a>
+<a href="https://github.com/harshmani/harshmani/commits"><img src="https://img.shields.io/github/last-commit/harshmani/harshmani?style=for-the-badge&labelColor=EC4899&color=0D1117" alt="Last commit"/></a>
 
 <br/><br/>
 
