@@ -252,7 +252,7 @@ Cross-platform database synchronization that keeps ERP and HRMS data consistent 
 
 <br/>
 
-<img src="https://ghchart.rshah.org/8B5CF6/harshmani" alt="Contribution heatmap" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=800&color=60A5FA&center=true&vCenter=true&width=600&lines=Commit+by+commit.;Shipping+code+every+week.;Open+source+next+%F0%9F%9A%80" alt="Activity typing"/>
 
 <br/><br/>
 
@@ -262,7 +262,13 @@ Cross-platform database synchronization that keeps ERP and HRMS data consistent 
 
 <br/><br/>
 
+<img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="200" alt="Coding GIF"/>
+
+<!-- Optional snake: after running the snake.yml workflow once, delete this comment line and uncomment the next one.
 <img src="https://raw.githubusercontent.com/harshmani/harshmani/output/github-snake-dark.svg" alt="Contribution snake" width="100%"/>
+-->
+
+<!-- NOTE: do NOT add external stat cards (github-readme-stats, trophies, activity-graph) back; their public servers are frequently down. -->
 
 </div>
 
