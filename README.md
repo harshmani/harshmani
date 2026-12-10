@@ -40,7 +40,8 @@
 <a href="#sec-04--career-timeline--経歴ログ"><code>04 · TIMELINE</code></a> ·
 <a href="#sec-05--architected-platforms--開発プロジェクト"><code>05 · PROJECTS</code></a> ·
 <a href="#sec-06--anime-vault--世界観"><code>06 · ANIME</code></a> ·
-<a href="#sec-07--transmission-link--連絡窓口"><code>07 · CONTACT</code></a>
+<a href="#sec-07--git-telemetry--コミット記録"><code>07 · GIT</code></a> ·
+<a href="#sec-08--transmission-link--連絡窓口"><code>08 · CONTACT</code></a>
 </sub>
 
 </div>
@@ -345,7 +346,53 @@ Microtek College of Management & Technology, Varanasi
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:3B82F6,50:8B5CF6,100:EC4899&height=3" width="100%" alt=""/>
 
-## SEC // 07 · Transmission Link // 連絡窓口
+## SEC // 07 · Git Telemetry // コミット記録
+
+> ### Commit Log & Activity
+> *Live telemetry from GitHub: commits, streaks, languages and contribution activity.*
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=harshmani&style=flat-square&color=8B5CF6&label=PROFILE+VIEWS" alt="Profile views"/>
+<a href="https://github.com/harshmani?tab=followers"><img src="https://img.shields.io/github/followers/harshmani?style=flat-square&label=FOLLOWERS&labelColor=0D1117&color=3B82F6&logo=github" alt="Followers"/></a>
+<a href="https://github.com/harshmani?tab=repositories"><img src="https://img.shields.io/github/stars/harshmani?style=flat-square&label=STARS&labelColor=0D1117&color=EC4899&affiliations=OWNER" alt="Stars"/></a>
+
+<br/><br/>
+
+<a href="https://github.com/harshmani">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=harshmani&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=8B5CF6&icon_color=EC4899&text_color=C9D1D9&ring_color=3B82F6&custom_title=%2F%2F%20GITHUB%20STATS" alt="GitHub stats"/>
+</a>
+<a href="https://github.com/harshmani?tab=repositories">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshmani&layout=compact&langs_count=8&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=C9D1D9&custom_title=%2F%2F%20TOP%20LANGUAGES" alt="Top languages"/>
+</a>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=harshmani&hide_border=true&background=0D1117&ring=3B82F6&fire=EC4899&currStreakLabel=8B5CF6&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E&stroke=8B5CF6" alt="Commit streak" width="70%"/>
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=harshmani&bg_color=0D1117&color=C9D1D9&line=8B5CF6&point=EC4899&area=true&area_color=3B82F6&title_color=8B5CF6&hide_border=true&custom_title=%2F%2F%20CONTRIBUTION%20GRAPH%20%C2%B7%20%E3%82%B3%E3%83%9F%E3%83%83%E3%83%88" alt="Contribution graph" width="100%"/>
+
+<br/>
+
+<sub><code>// TROPHY CASE</code></sub><br/>
+<img src="https://github-profile-trophy.vercel.app/?username=harshmani&theme=radical&no-frame=true&no-bg=true&margin-w=6&column=7" alt="GitHub trophies"/>
+
+<br/>
+
+<sub><code>// CONTRIBUTION SNAKE</code></sub><br/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harshmani/harshmani/output/github-snake-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harshmani/harshmani/output/github-snake.svg"/>
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/harshmani/harshmani/output/github-snake-dark.svg" width="100%"/>
+</picture>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3B82F6,50:8B5CF6,100:EC4899&height=3" width="100%" alt=""/>
+
+## SEC // 08 · Transmission Link // 連絡窓口
 
 <div align="center">
 
